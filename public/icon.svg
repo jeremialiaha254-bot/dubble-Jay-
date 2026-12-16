@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131926" />
+      <stop offset="100%" stop-color="#0B0E14" />
+    </linearGradient>
+    <linearGradient id="ring" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="14" y="14" width="484" height="484" rx="98" stroke="#262E3F" stroke-width="6" />
+  <!-- Dual overlapping cast frames -->
+  <rect x="92" y="138" width="212" height="164" rx="28" stroke="url(#ring)" stroke-width="24" />
+  <rect x="208" y="210" width="212" height="164" rx="28" fill="#0B0E14" stroke="#F8FAFC" stroke-width="24" />
+  <!-- Live broadcast aperture -->
+  <circle cx="314" cy="292" r="34" fill="#2563EB" />
+  <circle cx="372" cy="144" r="22" fill="#E11D48" />
+</svg>

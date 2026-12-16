@@ -1,0 +1,6 @@
+{
+  "name": "PrismCast Studio",
+  "description": "Multi-stream live broadcast studio with real-time scene compositing, audio mixing, dual-orientation output, and simultaneous platform streaming.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
